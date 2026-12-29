@@ -5,12 +5,12 @@ uvicorn[standard]
 # Sécurité : hachage des mots de passe, jetons, formulaire de connexion, fichier .env
 argon2-cffi==25.1.0
 PyJWT==2.15.1
-python-multipart==0.0.34
-python-dotenv==1.2.4
+python-multipart==0.0.37
+python-dotenv==1.2.5
 
 # Base de données
-SQLAlchemy==2.1.9
-psycopg[binary]==3.3.9
+SQLAlchemy==2.1.10
+psycopg[binary]==3.3.11
 
 # Modèle : versions figées, le pipeline exporté en dépend
 numpy==2.4.6
